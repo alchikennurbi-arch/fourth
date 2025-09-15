@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <body>
+      
+    </body>>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Product preview card component</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      body {
+        background-color: rgb(251, 240, 222);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+
+      .container {
+        background-color: white;
+        border-radius: 10px;
+        display: flex;
+        width: 600px;
+        height: 500px;
+        flex-direction: row;
+      }
+      .top {
+        width: 300px;
+        padding: 0px;
+        border-radius: 10px 0px 0px 10px;
+      }
+      .topp {
+        padding: 20px;
+        display: flex;
+        justify-content: center;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        margin-bottom: 30px;
+        margin-left: -170px;
+        margin-top: 1px;
+        color: gray;
+      }
+      .title {
+        padding: 10px;
+        display: flex;
+        justify-content: center;
+        margin-top: -45px;
+        margin-left: -40px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        
+      }
+      .card {
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        max-width: 600px;
+        padding: 10px;
+        margin-bottom: 10px;
+      }
+      .about {
+        padding: 18px;
+        font-size: 18px;
+        margin-top: -30px;
+        margin-bottom: -20px;
+        color: grey;
+        font-family: serif;
+      }
+      .prize {
+        margin-left: 170px;
+        margin-top: -65px;
+        text-decoration: line-through;
+        color: grey;
+      }
+      .discount {
+        margin-left: 20px;
+        margin-top: 60px;
+        font-size: 40px;
+        color: darkgreen;
+      }
+      .cart {
+        color: white;
+        width: 75%;
+        padding: 15px;
+        height: 23px;
+        margin-left: 15px;
+        border-radius: 5px;
+        font-size: 15px;
+        margin-top: -1px;
+      }
+
+      button {
+        justify-content: center;
+        align-items: center;
+        background-color: rgb(38, 75, 38);
+        border-radius: 10px;
+        width: 200px;
+        border: none;
+        height: 50px;
+        margin-top: 10px;
+        margin-left: 25px;
+      }
+      
+      
+      .icon {
+        display: flex;
+        background-color: rgb(39, 78, 39);
+        margin-left: 45px;
+        
+
+      }
+      .cart {
+        margin-right: 10px;
+
+      }
+
+
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img class="top" src="images/image-product-desktop.jpg" alt="Perfume" />
+      <div class="card">
+        <p class="topp">PERFUME</p>
+
+        <h1 class="title">
+          Gabrielle<br />
+          Essence Eau <br />De Parfum
+        </h1>
+        <p class="about">
+          A floral, solar and voluptuous interpretation composed by Olivier
+          Polge, Perfumer-Creator for the House of CHANEL.
+        </p>
+        <div class="info">
+          <h2 class="discount">$149.99</h2>
+          <p class="prize">$169.99</p>
+        </div>
+        <div class="knopka">
+          <img class="icon" src="images/icon-cart.svg" />
+          <button>
+            <p class="cart"><b>Add to Cart</b></p> 
+          </button>
+          </div>
+  </body>
+</html>
